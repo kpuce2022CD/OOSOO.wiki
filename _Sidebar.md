@@ -1,9 +1,9 @@
 # [Home][home]
 
-# 🙋‍♂️소개
+# :raising_hand_man:소개
 * [소개][소개]
 * [기능][기능]
-# 📒학습자료
+# :book:학습자료
 <details>
 <summary>학습 기술</summary>
 
@@ -14,10 +14,10 @@
 * [Recommendation System][recommender]
 </details>
 
-# 🧾메뉴얼
+# :scroll:메뉴얼
 * [사용자 메뉴얼][user-manual]
 
-# 👨‍💻개발자
+# :man_technologist:개발자
 * [개발자][contributor]
 
 
